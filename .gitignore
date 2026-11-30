@@ -154,3 +154,6 @@ __pycache__
 data_pipeline/data/
 data_pipeline/data_processing.ipynb
 data_pipeline/data_processing.py
+
+# 忽略 private key
+private_key
